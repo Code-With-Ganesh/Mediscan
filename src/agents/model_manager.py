@@ -21,13 +21,13 @@ class ModelManager:
     MODEL_CONFIG = {
         ModelTier.PRIMARY: {
             "provider": "groq",
-            "model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+            "model": "llama-3.3-70b-versatile",
             "max_tokens": 2000,
             "temperature": 0.7
         },
         ModelTier.SECONDARY: {
             "provider": "groq", 
-            "model": "llama-3.3-70b-versatile",
+            "model": "llama-3.1-70b-versatile",
             "max_tokens": 2000,
             "temperature": 0.7
         },
@@ -39,7 +39,7 @@ class ModelManager:
         },
         ModelTier.FALLBACK: {
             "provider": "groq",
-            "model": "llama3-70b-8192",
+            "model": "mixtral-8x7b-32768",
             "max_tokens": 2000,
             "temperature": 0.7
         }

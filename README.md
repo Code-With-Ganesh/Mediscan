@@ -1,5 +1,11 @@
 
 
+## 🚀 Live Demo
+
+**Try MediScan Now:** [https://mediscan-ganeshvaidya.streamlit.app](https://mediscan-ganeshvaidya.streamlit.app)
+
+Experience the AI-powered medical report analysis firsthand! Upload your blood test reports or use the sample PDF to see how MediScan provides instant health insights.
+
 ## 🌟 Features
 
 - Intelligent agent-based architecture with multi-model cascade system
